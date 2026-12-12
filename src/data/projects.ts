@@ -1,10 +1,10 @@
 import type { Lang } from "../i18n/translations";
 
-// import project1 from "../assets/project1.png";
+import project1 from "../assets/project1.png";
 import project2 from "../assets/project2.png";
 import project3 from "../assets/project3.png";
-// import project4 from "../assets/project4.png";
 import project5 from "../assets/project5.png";
+import project6 from "../assets/project6.png";
 
 export type Project = {
   slug: string;
@@ -17,15 +17,17 @@ export type Project = {
 };
 
 export const projects: Project[] = [
-  // {
-  //   slug: "flight-tracker",
-  //   title: "Flight Tracker",
-  //   description:
-  //     "Real-time flight tracker with an interactive map, airport weather, and aircraft information.",
-  //   stack: ["React", "JavaScript", "APIs", "CSS"],
-  //   image: project1,
-  //   githubUrl: "https://github.com/preislerbtw/flight-tracker",
-  // },
+  {
+    slug: "flight-tracker",
+    title: { en: "Flight Tracker", pt: "Rastreador de Voos" },
+    description: {
+      en: "Real-time flight tracker with an interactive map, airport weather, and aircraft information.",
+      pt: "Rastreador de voos em tempo real com mapa interativo, clima dos aeroportos e informações das aeronaves.",
+    },
+    stack: ["React", "Typescript", "CSS"],
+    image: project1,
+    githubUrl: "https://github.com/preislerbtw/flight-tracker",
+  },
   {
     slug: "web-photobooth",
     title: { en: "Web Photobooth", pt: "Cabine Fotográfica Web" },
@@ -41,21 +43,13 @@ export const projects: Project[] = [
     slug: "music-player",
     title: { en: "Music Player", pt: "Player de Música" },
     description: {
-      en: "A Spotify-style desktop music player featuring local folder import, library organization, and playback via YouTube API integration.",
-      pt: "Player de música para desktop inspirado no Spotify, com importação de pastas locais, organização da biblioteca e reprodução integrada à API do YouTube.",
+      en: "A Spotify-style desktop music player featuring local folder import, library organization, and a Python playlist downloader.",
+      pt: "Player de música para desktop inspirado no Spotify, com importação de pastas locais, organização da biblioteca e um downloader de playlists em Python.",
     },
-    stack: ["Electron", "React", "TypeScript", "Python", "Tailwind CSS"],
+    stack: ["Electron", "React", "TypeScript", "Python", "Tailwind CSS", "MondgoDB"],
     image: project3,
     githubUrl: "https://github.com/preislerbtw/music-player",
   },
-  // {
-  //   slug: "car-landing-page",
-  //   title: "Car Landing Page",
-  //   description: "A modern car landing page featuring a sleek design, responsive layout, smooth animations, and interactive sections focused on showcasing the vehicle's performance and features.",
-  //   stack: ["TypeScript", "React", "Tailwind CSS"],
-  //   image: project4,
-  //   githubUrl: "https://github.com/preislerbtw/car-landing-page",
-  // },
   {
     slug: "nike",
     title: { en: "Nike Landing Page", pt: "Página da Nike" },
@@ -65,7 +59,17 @@ export const projects: Project[] = [
     },
     stack: ["React", "JavaScript", "Tailwind CSS"],
     image: project5,
-    githubUrl: "https://github.com/preislerbtw/nike-landing-page"
+    githubUrl: "https://github.com/preislerbtw/nike-landing-page",
+  },
+  {
+    slug: "Finance Dashboard",
+    title: { en: "Finance Dashboard", pt: "Painel Financeiro" },
+    description: {
+      en: "A finance dashboard that provides a comprehensive overview of financial data, including income, expenses, and investment performance, with interactive charts and customizable reports.",
+      pt: "Um painel financeiro que oferece uma visão abrangente dos dados financeiros, incluindo renda, despesas e desempenho de investimentos, com gráficos interativos e relatórios personalizáveis.",
+    },
+    stack: ["React", "TypeScript", "Tailwind CSS", "Node.js", "Express", "PostggreSQL"],
+    image: project6,
+    githubUrl: "https://github.com/preislerbtw/finance-dashboard",
   }
 ];
-
