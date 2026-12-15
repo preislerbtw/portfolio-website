@@ -68,7 +68,7 @@ export const projects: Project[] = [
       en: "A finance dashboard that provides a comprehensive overview of financial data, including income, expenses, and investment performance, with interactive charts and customizable reports.",
       pt: "Um painel financeiro que oferece uma visão abrangente dos dados financeiros, incluindo renda, despesas e desempenho de investimentos, com gráficos interativos e relatórios personalizáveis.",
     },
-    stack: ["React", "TypeScript", "Tailwind CSS", "Node.js", "Express", "PostggreSQL"],
+    stack: ["React", "TypeScript", "Tailwind CSS", "Python", "Node.js", "Express", "PostgreSQL"],
     image: project6,
     githubUrl: "https://github.com/preislerbtw/finance-dashboard",
   }
