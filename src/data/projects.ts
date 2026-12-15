@@ -46,7 +46,7 @@ export const projects: Project[] = [
       en: "A Spotify-style desktop music player featuring local folder import, library organization, and a Python playlist downloader.",
       pt: "Player de música para desktop inspirado no Spotify, com importação de pastas locais, organização da biblioteca e um downloader de playlists em Python.",
     },
-    stack: ["Electron", "React", "TypeScript", "Python", "Tailwind CSS", "MondgoDB"],
+    stack: ["Electron", "React", "TypeScript", "Python", "Tailwind CSS", "MongoDB"],
     image: project3,
     githubUrl: "https://github.com/preislerbtw/music-player",
   },

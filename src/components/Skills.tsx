@@ -47,9 +47,9 @@ const GROUPS: Group[] = [
       { name: "Vite", devicon: "devicon-vitejs-plain colored" },
       { name: "Vercel", devicon: "devicon-vercel-original" },
       { name: "Postman", devicon: "devicon-postman-plain colored" },
-      { name: "Insomnia", devicon: "devicon-insomnia-plain colored" },
       { name: "Docker", devicon: "devicon-docker-plain colored" },
       { name: "Supabase", devicon: "devicon-supabase-plain colored" },
+      { name: "Render", devicon: "devicon-render-original" },
     ],
   },
 ];
